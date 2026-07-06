@@ -1,0 +1,9 @@
+.env
+.venv/
+workspace/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+yt_token.json
+client_secret.json
